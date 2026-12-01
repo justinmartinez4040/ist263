@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Week 14 Modal</title>
+
+  <style>
+
+    .container {
+
+      max-width: 800px;
+
+      margin: 0 auto;
+
+    }
+
+
+
+    .container img {
+
+      max-width: 100%;
+
+    }
+
+
+
+    .subscribe {
+
+      background-color: lightblue;
+
+      border: none;
+
+      padding: 0.3em 0.5em;
+
+      font-size: 1em;
+
+      cursor: pointer;
+
+    }
+
+
+
+    .modal {
+
+      display: none;
+
+      position: absolute;
+
+      top: 150px;
+
+      left: 5%;
+
+      width: 90%;
+
+      background-color: white;
+
+      border: 2px solid black;
+
+      padding: 1em;
+
+      z-index: 10;
+
+    }
+
+
+
+    .close {
+
+      float: right;
+
+    }
+
+
+
+    @media (min-width: 800px) {
+
+      .modal {
+
+        width: 500px;
+
+        left: 50%;
+
+        margin-left: -250px;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <img src="https://peopel-su.github.io/ist263/images/cupcakes.jpg" alt="Colorful frosted cupcakes">
+
+
+
+    <h1>Desserts</h1>
+
+
+
+    <p>Tootsie roll icing dessert oat cake lollipop jelly apple pie muffin. Jelly jelly-o bear claw topping muffin pudding oat cake. Carrot cake candy pie jujubes muffin tootsie roll. Brownie topping apple pie cupcake danish chocolate cotton candy gingerbread.</p>
+
+
+
+    <p>Biscuit oat cake soufflé icing gingerbread cotton candy shortbread cupcake gummi bears. Chocolate cake lollipop biscuit lemon drops jelly tiramisu pie oat cake liquorice. Carrot cake cake cupcake cupcake lollipop sweet roll.</p>
+
+
+
+    <p>Chocolate cake wafer cupcake candy canes carrot cake. Lollipop tart tootsie roll tart jelly-o candy canes candy. Halvah candy jelly-o jujubes toffee.</p>
+
+
+
+    <p>Muffin pastry cupcake cheesecake icing lollipop. Jelly beans tootsie roll tootsie roll toffee gummi bears chocolate bar. Tart cake donut fruitcake oat cake sesame snaps jelly cookie icing. Jelly liquorice pudding biscuit cookie sweet roll tootsie roll dessert lollipop.</p>
+
+
+
+    <button type="button" id="open-modal" class="subscribe">Subscribe to Our Newsletter</button>
+
+  </div>
+
+
+
+  <div id="modal" class="modal">
+
+    <button type="button" id="close-modal" class="close">X</button>
+
+    <h2>Subscribe to Our Newsletter</h2>
+
+    <p>Enter your email to get our latest dessert recipes.</p>
+
+    <form>
+
+      <label for="email">Email:</label>
+
+      <input type="email" id="email" name="email">
+
+      <input type="submit" value="Subscribe">
+
+    </form>
+
+  </div>
+
+
+
+  <script>
+
+    var modal = document.getElementById("modal");
+
+    var openButton = document.getElementById("open-modal");
+
+    var closeButton = document.getElementById("close-modal");
+
+
+
+    openButton.onclick = function() {
+
+      modal.style.display = "block";
+
+    };
+
+
+
+    closeButton.onclick = function() {
+
+      modal.style.display = "none";
+
+    };
+
+  </script>
+
+</body>
+
+</html>
